@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html class="light scroll-smooth" lang="zh-Hant">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>老江紅茶牛奶 - 高雄人的深夜食堂</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;600;700&amp;family=Work+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class", 
+      theme: {
+        extend: {
+          colors: {
+            "primary-fixed": "#ffddbb", 
+            "primary-container": "#8C2F1B",
+            "tertiary-fixed": "#ffdad5", 
+            "on-secondary": "#ffffff", 
+            "surface-container-highest": "#f0e0d1", 
+            surface: "#fff8f4", 
+            "surface-container": "#f7e7d8", 
+            "on-primary": "#ffffff", 
+            "on-secondary-fixed": "#2b1700", 
+            "tertiary-container": "#ff988b", 
+            tertiary: "#b4261f", 
+            "surface-variant": "#f0e0d1", 
+            "inverse-surface": "#382f25", 
+            background: "#FFF9F0", 
+            "on-background": "#221a11", 
+            "surface-bright": "#fff8f4", 
+            secondary: "#7f5623", 
+            "secondary-fixed": "#ffddba", 
+            "secondary-container": "#ffc78a", 
+            "inverse-primary": "#ffb868", 
+            "on-primary-container": "#663c00", 
+            "on-primary-fixed-variant": "#673d00", 
+            "surface-container-high": "#f6e5d7", 
+            "on-tertiary-container": "#900509", 
+            "primary-fixed-dim": "#ffb868", 
+            "surface-tint": "#885200", 
+            error: "#ba1a1a", 
+            "on-tertiary-fixed": "#410001", 
+            "on-tertiary": "#ffffff", 
+            "surface-dim": "#e8d7c9", 
+            "on-error": "#ffffff", 
+            "on-secondary-fixed-variant": "#643f0d", 
+            "on-secondary-container": "#7a511f", 
+            "tertiary-fixed-dim": "#ffb4aa", 
+            "surface-container-low": "#FEF3E2", 
+            "on-surface": "#221a11", 
+            primary: "#885200", 
+            "on-surface-variant": "#544433", 
+            "surface-container-lowest": "#ffffff", 
+            "on-tertiary-fixed-variant": "#92070a", 
+            "on-error-container": "#93000a", 
+            "inverse-on-surface": "#ffeedf", 
+            "error-container": "#ffdad6", 
+            "on-primary-fixed": "#2b1700", 
+            outline: "#877461", 
+            "outline-variant": "#dac2ad", 
+            "secondary-fixed-dim": "#f3bc80"
+          }, 
+          borderRadius: {
+            DEFAULT: "0.125rem", 
+            lg: "0.25rem", 
+            xl: "0.5rem", 
+            full: "0.75rem"
+          }, 
+          spacing: {
+            gutter: "24px", 
+            margin: "32px", 
+            unit: "8px", 
+            "container-max": "1120px"
+          }, 
+          fontFamily: {
+            "label-sm": ["Work Sans"], 
+            "headline-lg": ["Noto Serif TC"], 
+            "headline-md": ["Noto Serif TC"], 
+            "body-lg": ["Work Sans"], 
+            "body-md": ["Work Sans"]
+          }, 
+          fontSize: {
+            "label-sm": ["12px", {lineHeight: "1", letterSpacing: "0.05em", fontWeight: "600"}], 
+            "headline-lg": ["40px", {lineHeight: "1.2", letterSpacing: "-0.02em", fontWeight: "700"}], 
+            "headline-md": ["28px", {lineHeight: "1.3", fontWeight: "600"}], 
+            "body-lg": ["18px", {lineHeight: "1.6", fontWeight: "400"}], 
+            "body-md": ["16px", {lineHeight: "1.5", fontWeight: "400"}]
+          }
+        }
+      }
+    };
+    </script>
+    <style>
+    .material-symbols-outlined {
+        font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24
+    }
+    .stamp-effect {
+        border: 2px dashed #8c2f1b;
+        transform: rotate(-5deg)
+    }
+    .paper-grain {
+        background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuDTqxCJoWb5RrvsWKDNmlG1DAo-qdbNFI1Sj5uqjwd4YlOrAUtvMVb0vEnAqoXFKJKuqLj70giZbJy8JRtSllthx6qrAIqePU_Sns-reNGBsVVKHO9ZwJJU6wiqoAuKz-dqxkfP2XDocxP_Ab9YYWW3jG4eSCpK6kHtnElb6MrPgbRj_I9PC7ftpTdvkHS59-dMHigsEr7tlmwYN7uWTPfR-cTLDSZmUeosSRdUpoYcI44jcYNlLgBvgacKEjb5xT6yX0-vZOXiXMff);
+        background-blend-mode: multiply;
+    }
+    .dotted-divider {
+        background-image: linear-gradient(to right, #8a726c 33%, rgba(255,255,255,0) 0%);
+        background-position: bottom;
+        background-size: 6px 1px;
+        background-repeat: repeat-x;
+    }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md paper-grain">
+    <!-- TopNavBar -->
+    <header class="sticky top-0 w-full z-50 bg-[#FDFBF7]/95 backdrop-blur-sm dark:bg-stone-950 border-b border-orange-100 dark:border-stone-800">
+        <div class="flex justify-between items-center max-w-7xl mx-auto px-6 py-4 md:px-12">
+            <div class="text-2xl font-bold text-[#8C2F1B] dark:text-red-500 font-serif">老江紅茶牛奶</div>
+            <nav class="hidden md:flex gap-8 items-center">
+                <a class="text-stone-600 dark:text-stone-400 font-medium hover:text-[#8C2F1B] dark:hover:text-red-300 transition-colors duration-300 font-serif tracking-tight" href="#hero">首頁</a>
+                <a class="text-stone-600 dark:text-stone-400 font-medium hover:text-[#8C2F1B] dark:hover:text-red-300 transition-colors duration-300 font-serif tracking-tight" href="#features">特色介紹</a>
+                <a class="text-stone-600 dark:text-stone-400 font-medium hover:text-[#8C2F1B] dark:hover:text-red-300 transition-colors duration-300 font-serif tracking-tight" href="#menu">經典菜單</a>
+                <a class="text-stone-600 dark:text-stone-400 font-medium hover:text-[#8C2F1B] dark:hover:text-red-300 transition-colors duration-300 font-serif tracking-tight" href="#location">門市資訊</a>
+            </nav>
+            <button class="bg-[#8c2f1b] text-white px-6 py-2 rounded-lg font-label-sm hover:opacity-90 transition-opacity">
+                立即點餐
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section: The Heritage -->
+        <section id="hero" class="relative min-h-[819px] flex items-center overflow-hidden">
+            <div class="absolute inset-0 z-0">
+                <img class="w-full h-full object-cover brightness-75" alt="Vintage Taiwanese street scene" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC6qqa4EHY-RQ8YT53tYms9ub_jF7hCJGfOc1m2uFTpkTnNXa4D6bYgzP9noTs_2HrxE5boxDH9ptkffHMpxeEokeYDKwIlRS4kwDki0ZaOd2KNGi6313D82WatVA2kh6G9uk3HRqeOOSX9pJczZHyYy7RrMXbts70nX-ae_Drm5YVu_Ct115u3jTME1aKfIIdhgQufFAp8WfX2ryH_-Gl-crwYtcRzIpcTHqBIxCnTnnRLf1i6YebUvGhqy9eDjrFSXwtLAZZkEI0f"/>
+                <div class="absolute inset-0 bg-gradient-to-r from-[#FFF9F0]/90 via-[#FFF9F0]/40 to-transparent"></div>
+            </div>
+            <div class="container mx-auto px-6 md:px-12 relative z-10 max-w-7xl">
+                <div class="max-w-2xl space-y-6">
+                    <div class="inline-block px-4 py-1 border border-primary text-primary font-label-sm uppercase tracking-widest">
+                        EST. 1953
+                    </div>
+                    <h1 class="font-headline-lg text-headline-lg text-[#8C2F1B] md:text-6xl">
+                        高雄人的深夜食堂<br/>
+                        跨越七十載的經典滋味
+                    </h1>
+                    <p class="font-body-lg text-body-lg text-on-surface-variant max-w-lg">
+                        從南台路起家，創辦人江漢源先生以「老江」為名，將每一杯紅茶牛奶注入職人靈魂。在那個物資匱乏的年代，我們守候著城市的燈火，成為高雄記憶裡最溫暖的一道光。
+                    </p>
+                    <div class="flex gap-4 pt-4">
+                        <a href="#features" class="bg-[#8C2F1B] text-white px-8 py-4 rounded-xl font-label-sm flex items-center gap-2 hover:bg-[#6D2415] transition-colors">
+                            探索故事 <span class="material-symbols-outlined">arrow_downward</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <!-- The "Stamp" Specialty Component -->
+            <div class="absolute bottom-12 right-12 hidden lg:block">
+                <div class="stamp-effect bg-white p-6 rounded-full flex flex-col items-center justify-center text-[#8C2F1B] border-2 border-[#8C2F1B] w-40 h-40">
+                    <span class="font-bold text-xl font-serif">傳承三代</span>
+                    <span class="text-xs">百年初心</span>
+                    <span class="material-symbols-outlined mt-2">verified</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Feature Grid: The Secrets -->
+        <section id="features" class="py-24 bg-surface-container-low">
+            <div class="max-w-7xl mx-auto px-6 md:px-12">
+                <div class="mb-16 text-center max-w-3xl mx-auto">
+                    <h2 class="font-headline-md text-headline-md text-[#8C2F1B] mb-4 underline decoration-outline-variant decoration-dotted underline-offset-8">
+                        隱藏在歲月裡的職人秘辛
+                    </h2>
+                    <p class="font-body-md text-body-md text-on-surface-variant">
+                        不妥協的工法，是老江對品質最堅定的承諾。每一滴茶湯都蘊含著對高雄這片土地的深情。
+                    </p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+                    <!-- Bento Card 1: The Blend -->
+                    <div class="md:col-span-8 group overflow-hidden bg-[#FCF5E8] border border-orange-100 rounded-xl relative">
+                        <div class="absolute inset-0 opacity-0 group-hover:opacity-10 transition-opacity">
+                            <img class="w-full h-full object-cover" alt="High quality tea leaves" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCUfXc50loNbmb-2y4U2i3wWog-7Dl_Ip-s4R1yFs4TErQA2wO52XDvzg40MNIRL1ogv3R21RRoX4aZ25JnWSH2PtKUWEHQQFrnqiVeNoq3MsZkLcQiRou0PZBJHdRzPkUY85cTHqZwAVl8tqZkESItypYK5qZ4c7-DbznQpdbTpDx-bmVVaaoKogdHw6t-b6K43ZSSl3VIvnKfmroaGDHbcnIxG2AMjIw9OIFchwjG_SKwFvuRpPcaEqQjtDCLlzD4zDTT7jcnCtdj"/>
+                        </div>
+                        <div class="p-8 relative z-10">
+                            <span class="material-symbols-outlined text-primary text-4xl mb-4">temp_preferences_custom</span>
+                            <h3 class="font-headline-md text-headline-md mb-4 text-[#8C2F1B]">冰鎮古法秘方紅茶</h3>
+                            <p class="font-body-md text-body-md text-on-surface-variant max-w-xl">
+                                選用多種頂級茶葉調配，堅持以最傳統的悶泡法。老江最引以為傲的是「急速冷卻」技術，不添加冰塊稀釋，保證每一口都是醇厚茶香。
+                            </p>
+                            <div class="mt-8 border-t border-orange-100 pt-6 flex items-center gap-4">
+                                <span class="font-label-sm text-primary">秘訣 01 / 嚴選茶材</span>
+                                <div class="h-px flex-1 bg-orange-100"></div>
+                                <span class="font-label-sm text-primary">秘訣 02 / 冰鎮工藝</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Bento Card 2: The Milk -->
+                    <div class="md:col-span-4 bg-[#8C2F1B] text-white rounded-xl p-8 flex flex-col justify-between">
+                        <div>
+                            <span class="material-symbols-outlined text-4xl mb-6 text-orange-200" data-weight="fill">water_drop</span>
+                            <h3 class="font-headline-md text-headline-md mb-4 text-orange-200">整瓶高牧鮮乳</h3>
+                            <p class="font-body-md text-orange-50">
+                                堅持使用高雄在地「高牧鮮乳」，將整瓶鮮乳豪邁倒入。不添加人工香料，只為呈現最純粹的乳香。
+                            </p>
+                        </div>
+                        <img class="mt-8 rounded-lg aspect-square object-cover mix-blend-screen opacity-60" alt="Fresh milk bottle" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDNVLqIjLNUXxLOteYHfYoz3mMrb6zimmFucx_8I5gG2Mr1JOMkucUrOy_SMraYTA0vZPkx4QzDf80RfWCCvo-xoTqYmCdaMKbYKkQjVzUseHKy9vNXECOFmK7gJymvFjkArQDs4sBSQ7gXoAZFKIez2flbKlmbwamxsLDsYa4Z8Za8Ny9FUQ5qStLlUA8vwoqJfXN8Xrljkhj4L9kOUNfyIxhs2TaYdJ2wTd3MwsfPMoRKAauM39nrTeW2Jegoa-oi33RhbbJNENvq"/>
+                    </div>
+                    <!-- Bento Card 3: The Toast -->
+                    <div class="md:col-span-4 bg-surface-container-high rounded-xl p-8 border border-orange-100">
+                        <span class="material-symbols-outlined text-secondary text-4xl mb-4">breakfast_dining</span>
+                        <h3 class="font-headline-md text-headline-md mb-4 text-[#8C2F1B]">酥烤靈魂吐司</h3>
+                        <p class="font-body-md text-on-surface-variant">
+                            使用古董級烤箱，外酥內軟的秘訣在於那一層厚厚的瑞穗奶油，每一口都是鹹甜交織的記憶。
+                        </p>
+                    </div>
+                    <!-- Bento Card 4: Service -->
+                    <div class="md:col-span-8 bg-white border border-orange-100 rounded-xl overflow-hidden flex flex-col md:flex-row">
+                        <div class="md:w-1/2">
+                            <img class="w-full h-full object-cover" alt="Interior of nostalgic diner" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDJUJ2WANqmoJ9J4BWPVAnalQ1yKMplSG8IbjtbsA-5xUPOdnPb90vv_Pxvs3VCO87DzXkt-Zq5oBzXrAjRdNj3qtSzJQc7InxzNzg4eGiUkAVY8bB9n47MwoQuvALKMpIpIdFpq2XwWwDbJh31qf7SYH7wndQfiQHo_Sc7zflHsYA83Lrko5FS-8jqTcxBEtNBk4vJs70YcDiH1viZY_j1VEMyyIU5AraDvKts80sa6V6dhobSAqDQtFUq30Nrhw8aN-itKh00U6Y_"/>
+                        </div>
+                        <div class="p-8 md:w-1/2 flex flex-col justify-center">
+                            <h3 class="font-headline-md text-headline-md mb-4 text-[#8C2F1B]">全天候的陪伴</h3>
+                            <p class="font-body-md text-on-surface-variant">
+                                南台總店 24 小時不打烊。無論是清晨的第一杯奶茶，還是深夜疲憊後的吐司，老江始終敞開大門。
+                            </p>
+                            <a class="mt-6 text-[#8C2F1B] font-bold flex items-center gap-2 group" href="#location">
+                                查看總店地址 <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu Section (from _2/code.html) -->
+        <section id="menu" class="py-24 bg-background">
+            <div class="max-w-7xl mx-auto px-6 md:px-12">
+                <header class="mb-16 md:mb-24 flex flex-col md:flex-row justify-between items-end gap-8">
+                    <div class="max-w-2xl">
+                        <span class="font-label-sm text-label-sm text-primary mb-4 block tracking-[0.2em] uppercase">Authentic Taste Since 1953</span>
+                        <h2 class="font-headline-lg text-headline-lg text-[#8C2F1B] mb-6">經典高雄味，<br/>傳承七十載的午夜暖心。</h2>
+                        <p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+                            從南台路的一間小攤位開始，我們堅持用最簡單的食材，做出最純粹的美味。每一杯紅茶牛奶、每一片現烤吐司，都乘載著港都街頭的集體記憶。
+                        </p>
+                    </div>
+                </header>
+
+                <div class="mb-24">
+                    <div class="flex items-center gap-4 mb-10">
+                        <h3 class="font-headline-md text-headline-md text-on-surface whitespace-nowrap">招牌飲品</h3>
+                        <div class="h-[1px] w-full bg-outline-variant"></div>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
+                        <!-- Item 1 -->
+                        <div class="group">
+                            <div class="relative aspect-[4/5] mb-6 overflow-hidden bg-surface-container">
+                                <img class="w-full h-full object-cover grayscale-[20%] group-hover:scale-105 transition-transform duration-700" alt="Iced milk tea" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBHWWboLH1C3tWRpIWCrMdT3rU6qPKlCrvVCGqmiP1fe3NGv6QcTJL0Sv7a0FbN6x7oOYdFR9XG1FpgBDfEL90UMNeXMwJbCROXuAteLPm58zSyqu6sn6G7bgIkKaLAQ4eWYOIIzM8u8ApjYa4gVCgLvjFLmHW6tC0uxGXJz26WX7uhgm8a4_azV5CI-O1zPrXcNMuVMtO5SKW77fAmA2BWqFaY4vQas87QVZcUkL7HsiLHTizEgYrefu5Kns8nVH5lT4zBLrGsNb3"/>
+                                <div class="absolute top-4 right-4 bg-primary text-white px-3 py-1 font-label-sm text-label-sm">必點</div>
+                            </div>
+                            <div class="flex justify-between items-baseline mb-2 border-b border-dashed border-outline pb-2">
+                                <h4 class="font-headline-md text-xl">紅茶牛奶</h4>
+                                <span class="font-label-sm text-lg text-primary">$65</span>
+                            </div>
+                            <p class="font-body-md text-on-surface-variant">選用古法熬煮紅茶，混合高雄在地牧場鮮乳，比例完美，茶香濃郁奶味醇厚。</p>
+                        </div>
+                        <!-- Item 2 -->
+                        <div class="group">
+                            <div class="relative aspect-[4/5] mb-6 overflow-hidden bg-surface-container">
+                                <img class="w-full h-full object-cover grayscale-[20%] group-hover:scale-105 transition-transform duration-700" alt="Black tea" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA3dir5UuOkZC56ySLAAw2n-0QYkGS1H7Ye_-D32OWPt0RZZXF6epEZf-teg3iZi-NCQEecfBpP5QDwDHzWG-mysegR1CWhbTL1k1FpVENb4o2BFu_zmTF9bcGfCgf99skvlFlfNEb-jhr5q4GodxRObuXZBYULb6KmIL4dAo_d_PehPUvoNAxYGA1aRadErnf9jXfFMES6msQYEnLepg4LwwDRPXGJukc2HHvTSJZn-sNFdM5MtxgZ-gt3cPz627z_Fw0GmaihBJ2s"/>
+                            </div>
+                            <div class="flex justify-between items-baseline mb-2 border-b border-dashed border-outline pb-2">
+                                <h4 class="font-headline-md text-xl">古早味紅茶</h4>
+                                <span class="font-label-sm text-lg text-primary">$40</span>
+                            </div>
+                            <p class="font-body-md text-on-surface-variant">傳統焙火茶葉熬煮，加入適量二砂糖，口甘不澀，是最純粹的老味道。</p>
+                        </div>
+                        <!-- Item 3 -->
+                        <div class="group">
+                            <div class="relative aspect-[4/5] mb-6 overflow-hidden bg-surface-container">
+                                <img class="w-full h-full object-cover grayscale-[20%] group-hover:scale-105 transition-transform duration-700" alt="Specialty coffee" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBghvSbRIRZfyHS6V8M9XtzsxjRPW2UayIUB9lqscm-sbh4xe2NZuM_zaA8YCR74no4a-tE4vVUxwOFUHrvhS5CVxsl8rNvErCfll1Uxbt9gAAIt3NPtSz1z8gDCUyUvVQfrWgw2-gMBwDw5yx6ByJ1YB4GWCpWIrE1_UkkPaWXehShw45sm61wFF1UtsV_r4wG6rpb58PG4GURr0joULGS_I-QrM3m8uV0xGrquR7KKZvGkFMcnPyKovWm8ey6dSidtPxpV0He1cuL"/>
+                            </div>
+                            <div class="flex justify-between items-baseline mb-2 border-b border-dashed border-outline pb-2">
+                                <h4 class="font-headline-md text-xl">特製咖啡</h4>
+                                <span class="font-label-sm text-lg text-primary">$55</span>
+                            </div>
+                            <p class="font-body-md text-on-surface-variant">老派風格深度烘焙，苦甜適中，喚醒港都早晨的最佳選擇。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mb-24">
+                    <div class="flex items-center gap-4 mb-10">
+                        <h3 class="font-headline-md text-headline-md text-on-surface whitespace-nowrap">現烤吐司與小點</h3>
+                        <div class="h-[1px] w-full bg-outline-variant"></div>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-stretch">
+                        <div class="md:col-span-8 bg-surface-container-low border border-outline-variant p-8 md:p-12 flex flex-col justify-center">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-12">
+                                <div class="flex flex-col gap-4">
+                                    <div class="flex justify-between items-baseline border-b border-dotted border-outline pb-1">
+                                        <h4 class="font-headline-md text-lg">奶油吐司</h4>
+                                        <span class="text-primary font-bold">$45</span>
+                                    </div>
+                                    <p class="text-on-surface-variant text-sm">炭火慢烤至微焦，塗上厚厚一層紐西蘭天然奶油，鹹甜交織。</p>
+                                </div>
+                                <div class="flex flex-col gap-4">
+                                    <div class="flex justify-between items-baseline border-b border-dotted border-outline pb-1">
+                                        <h4 class="font-headline-md text-lg">火腿蛋吐司</h4>
+                                        <span class="text-primary font-bold">$55</span>
+                                    </div>
+                                    <p class="text-on-surface-variant text-sm">半熟蛋黃流瀉在特製火腿上，每一口都是滿足的幸福感。</p>
+                                </div>
+                                <div class="flex flex-col gap-4">
+                                    <div class="flex justify-between items-baseline border-b border-dotted border-outline pb-1">
+                                        <h4 class="font-headline-md text-lg">肉鬆蛋吐司</h4>
+                                        <span class="text-primary font-bold">$55</span>
+                                    </div>
+                                    <p class="text-on-surface-variant text-sm">在地名店肉鬆搭配現炸蛋酥，口感層次豐富。 </p>
+                                </div>
+                                <div class="flex flex-col gap-4">
+                                    <div class="flex justify-between items-baseline border-b border-dotted border-outline pb-1">
+                                        <h4 class="font-headline-md text-lg">半熟蛋 (單點)</h4>
+                                        <span class="text-primary font-bold">$20</span>
+                                    </div>
+                                    <p class="text-on-surface-variant text-sm">老江獨家火侯，完美蛋液比例，內行人的靈魂加點。</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="md:col-span-4 relative overflow-hidden h-64 md:h-auto border border-outline-variant">
+                            <img class="w-full h-full object-cover" alt="Toasted bread with butter" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD9mk97nG2ZlS5lNVmuZUOmoeeNM6nUZ8cfxbX357jjmQuxx3K7eCY9ixNSEfzZrvcHUvUg9edsQ3Exdy3HCTIDsDjKHPfOIE8aDvl6yVVGs9uO85cl9w4jZeatwKzX64Ug9PojCj5SwjrCclHCsYAeB7avCxNuaqlTXCID-bPNdzHZPTRe3vc9ayXldGx1E44gm1l0XDFJYM3hQEBL87mhESISnmLxwGi-wnnvcU_5eLQuUsyNNjBTJoSBNAC1uAhXcecyfE1FP6oQ"/>
+                            <div class="absolute inset-0 bg-primary/10 mix-blend-multiply"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                    <div class="bg-surface-container p-8 md:p-12 relative overflow-hidden border border-outline-variant">
+                        <div class="relative z-10">
+                            <h3 class="font-headline-md text-2xl mb-4 text-primary">經典蛋餅系列</h3>
+                            <p class="font-body-md mb-8 text-on-surface-variant">傳統手工粉漿皮，外皮酥脆內裡Q彈，搭配獨門蒜蓉醬汁。</p>
+                            <ul class="space-y-4">
+                                <li class="flex justify-between border-b border-dotted border-outline-variant pb-2">
+                                    <span>原味蛋餅</span>
+                                    <span class="font-bold">$35</span>
+                                </li>
+                                <li class="flex justify-between border-b border-dotted border-outline-variant pb-2">
+                                    <span>起司蛋餅</span>
+                                    <span class="font-bold">$45</span>
+                                </li>
+                                <li class="flex justify-between border-b border-dotted border-outline-variant pb-2">
+                                    <span>火腿蛋餅</span>
+                                    <span class="font-bold">$45</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="flex flex-col justify-between">
+                        <div class="p-8 border border-primary/20 bg-primary-fixed/30 rounded-xl mb-8">
+                            <div class="flex items-center gap-4 mb-4">
+                                <span class="material-symbols-outlined text-primary text-3xl">restaurant</span>
+                                <h3 class="font-headline-md text-xl">主廚推薦組合</h3>
+                            </div>
+                            <p class="font-body-md text-on-surface-variant mb-6">老江經典 A 套餐：紅茶牛奶 + 火腿蛋吐司 + 半熟蛋</p>
+                            <div class="flex items-center justify-between">
+                                <span class="text-2xl font-bold text-primary">$130</span>
+                                <button class="bg-primary text-white px-6 py-2 text-sm font-bold uppercase tracking-wider">點擊選購</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Location Section (from _3/code.html) -->
+        <section id="location" class="py-24 bg-surface-container-low border-t border-orange-100">
+            <div class="max-w-7xl mx-auto px-6 md:px-12">
+                <div class="flex flex-col items-center text-center mb-16">
+                    <div class="inline-block border border-primary/30 px-4 py-1 mb-6 rotate-[-1deg] bg-primary-fixed/30 shadow-sm">
+                        <span class="font-label-sm text-label-sm text-primary uppercase tracking-widest">EST. 1953 KAOHSIUNG</span>
+                    </div>
+                    <h2 class="font-headline-lg text-headline-lg text-[#8C2F1B] mb-4">南台總店</h2>
+                    <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
+                        跨越半世紀的經典滋味，在高雄南台路為您守候。無論是清晨的序幕，還是深夜的慰藉，我們始終如一。
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter mb-20">
+                    <!-- Location Details -->
+                    <div class="md:col-span-5 bg-surface-container p-8 border border-outline-variant flex flex-col justify-between shadow-sm">
+                        <div>
+                            <h3 class="font-headline-md text-headline-md text-on-surface mb-8 pb-4 border-b border-dashed border-outline/30">聯絡資訊</h3>
+                            <div class="space-y-8">
+                                <div class="flex gap-4">
+                                    <span class="material-symbols-outlined text-primary">location_on</span>
+                                    <div>
+                                        <p class="font-label-sm text-label-sm text-outline mb-1">地址 ADDRESS</p>
+                                        <p class="font-body-lg text-body-lg text-on-surface">高雄市新興區南台路 51 號</p>
+                                    </div>
+                                </div>
+                                <div class="flex gap-4">
+                                    <span class="material-symbols-outlined text-primary">call</span>
+                                    <div>
+                                        <p class="font-label-sm text-label-sm text-outline mb-1">電話 PHONE</p>
+                                        <p class="font-body-lg text-body-lg text-on-surface">(07) 285-6860</p>
+                                    </div>
+                                </div>
+                                <div class="flex gap-4">
+                                    <span class="material-symbols-outlined text-primary">schedule</span>
+                                    <div>
+                                        <p class="font-label-sm text-label-sm text-outline mb-1">營業時間 HOURS</p>
+                                        <p class="font-body-lg text-body-lg font-bold text-primary">24 小時營業 (全年無休)</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="mt-12 flex gap-4">
+                            <button class="flex-1 border border-primary text-primary py-3 font-serif font-bold hover:bg-primary-fixed transition-colors">致電門市</button>
+                            <button class="flex-1 bg-primary text-on-primary py-3 font-serif font-bold hover:opacity-90 transition-opacity shadow-md">開啟導航</button>
+                        </div>
+                    </div>
+                    <!-- Map Component -->
+                    <div class="md:col-span-7 h-[400px] md:h-auto min-h-[400px] bg-surface-container-high border border-outline-variant overflow-hidden relative group">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3682.607753342629!2d120.30021099999999!3d22.6311182!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x346e04899e313b83%3A0x7bf3d94bd6c8c753!2z6ICB5rGf57SF6Iy254mb5aW2LeWNl-WPsOe4veW6lw!5e0!3m2!1szh-TW!2stw!4v1776970595907!5m2!1szh-TW!2stw" 
+                            width="100%" 
+                            height="100%" 
+                            style="border:0; min-height: 400px;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+                    <div class="bg-surface border border-outline-variant p-8 relative overflow-hidden group hover:bg-surface-container transition-colors shadow-sm">
+                        <div class="absolute -right-4 -top-4 w-24 h-24 border border-primary/20 rounded-full flex items-center justify-center opacity-40 group-hover:rotate-12 transition-transform">
+                            <span class="font-serif text-xs font-bold text-primary">EST. 1953</span>
+                        </div>
+                        <h3 class="font-headline-md text-headline-md text-secondary mb-4">承襲經典</h3>
+                        <p class="font-body-md text-body-md text-on-surface-variant">自1953年起，堅持使用高品質茶葉與純鮮奶，調配出那一杯令人魂牽夢縈的紅茶牛奶。</p>
+                    </div>
+                    <div class="bg-surface border border-outline-variant p-8 relative overflow-hidden group hover:bg-surface-container transition-colors shadow-sm">
+                        <h3 class="font-headline-md text-headline-md text-secondary mb-4">深夜食堂</h3>
+                        <p class="font-body-md text-body-md text-on-surface-variant">高雄人的共同記憶。在無眠的夜晚，一份半熟蛋土司與一瓶紅茶牛奶，是最溫暖的陪伴。</p>
+                        <div class="mt-6 overflow-hidden">
+                            <img class="w-full h-32 object-cover sepia-[0.5] transition-transform duration-500 group-hover:scale-110" alt="Toasted bread" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAYbOTbLkn1wU-hsnx9dNHj16OGFZ3OxEP6DIMu4dXcv3cIqJjUCHNM0cADS-rZX456cHRfJjYJz4QyUh6ZNW_WsQ7RDWUo7ZmxNRb5il8ZhF-DCUW_oqQM2nWCxpo9QVbccHtNp_zIaGBA06i-7p3Es3QmneBEm8Y0qlpAGg1LPu2yWeBA2I8BANn7v78fXL81JF_J_mCT7qck1Dxl8At74IQ8KwCW4KkVl4qr09hlFrrt0OCNOqFq7q_ev08npzaXLhFPwtErFDqz"/>
+                        </div>
+                    </div>
+                    <div class="bg-surface border border-outline-variant p-8 flex flex-col justify-center items-center text-center group hover:bg-surface-container transition-colors shadow-sm">
+                        <div class="w-16 h-16 border-2 border-primary rounded-full flex items-center justify-center mb-4 bg-primary/5">
+                            <span class="material-symbols-outlined text-primary text-3xl">restaurant</span>
+                        </div>
+                        <h3 class="font-headline-md text-headline-md text-secondary mb-2">現點現做</h3>
+                        <p class="font-body-md text-body-md text-on-surface-variant">我們保證每一份餐點都是現點現做，保留最純粹的溫度與口感。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action -->
+        <section class="py-16 bg-[#FFF9F0]">
+            <div class="max-w-7xl mx-auto px-6 md:px-12">
+                <div class="bg-[#F59E0B] rounded-3xl p-12 text-center text-white relative overflow-hidden">
+                    <div class="absolute inset-0 paper-grain opacity-20 pointer-events-none"></div>
+                    <div class="relative z-10">
+                        <h2 class="font-headline-lg mb-6">想品嚐這份經典嗎？</h2>
+                        <p class="font-body-lg mb-10 max-w-xl mx-auto text-orange-50">
+                            現在就下單，體驗傳承七十年的高雄正宗紅茶牛奶與奶油吐司。
+                        </p>
+                        <div class="flex flex-col md:flex-row justify-center gap-4">
+                            <button class="bg-[#8C2F1B] text-white px-10 py-4 rounded-full font-bold hover:bg-[#6D2415] transition-colors shadow-lg">
+                                南台總店 外帶點餐
+                            </button>
+                            <button class="border-2 border-white text-white px-10 py-4 rounded-full font-bold hover:bg-white/10 transition-colors">
+                                查看全台門市
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-orange-50 border-t border-orange-100 w-full mt-auto">
+        <div class="max-w-7xl mx-auto px-6 py-12 md:py-16 flex flex-col md:flex-row justify-between items-center gap-8 text-center md:text-left">
+            <div class="space-y-4">
+                <div class="text-lg font-bold text-[#8C2F1B] font-serif">老江紅茶牛奶</div>
+                <p class="font-serif text-sm text-stone-600">高雄市新興區南台路 51 號</p>
+                <p class="font-serif text-sm text-stone-600">© 1953 老江紅茶牛奶 南台總店. All Rights Reserved.</p>
+            </div>
+            <div class="flex gap-8">
+                <a class="text-stone-500 hover:text-[#8C2F1B] underline font-serif text-sm" href="#">品牌故事</a>
+                <a class="text-stone-500 hover:text-[#8C2F1B] underline font-serif text-sm" href="#location">分店資訊</a>
+                <a class="text-stone-500 hover:text-[#8C2F1B] underline font-serif text-sm" href="#">合作提案</a>
+                <a class="text-stone-500 hover:text-[#8C2F1B] underline font-serif text-sm" href="#">聯絡我們</a>
+            </div>
+            <div class="flex gap-4">
+                <a class="w-10 h-10 rounded-full bg-white flex items-center justify-center text-stone-600 hover:bg-[#8C2F1B] hover:text-white transition-all shadow-sm" href="#">
+                    <span class="material-symbols-outlined">share</span>
+                </a>
+                <a class="w-10 h-10 rounded-full bg-white flex items-center justify-center text-stone-600 hover:bg-[#8C2F1B] hover:text-white transition-all shadow-sm" href="#location">
+                    <span class="material-symbols-outlined">location_on</span>
+                </a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
